@@ -1,0 +1,31 @@
+# ===================== Keil MDK =====================
+# Keil 用户界面布局、窗口配置
+*.uvguix.*
+# 编译输出、目标文件
+*.o
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+# Keil 自动生成的输出目录（看你工程名字，通用写上）
+Objects/
+Listings/
+# 部分版本、模板生成的 Debug / Release
+Debug/
+Release/
+
+# ===================== VSCode =====================
+# VSCode 工作区配置、扩展缓存
+.vscode/
+# 如果你想保留自己的配置（比如 c_cpp_properties.json），就删掉这一行，按需取舍
+
+# ===================== 工具链、CMake / Make 构建 =====================
+build/
+cmake-build-*/
+Makefile.out
+
+# ===================== 系统杂项 =====================
+.DS_Store        # mac 文件夹隐藏文件
+Thumbs.db        # Windows 缩略图缓存
+*.log            # 各种日志文件
